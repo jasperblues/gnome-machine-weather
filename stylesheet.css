@@ -1,0 +1,112 @@
+.mw-icon.warn { color: #f5c211; }
+.mw-icon.crit { color: #ed333b; }
+
+/* Blur my Shell makes menus fully transparent over a blur, which turns mid-grey above a
+   white window. Tint it so the text stays readable; without it, the theme's background stays. */
+.bms-popup-background-light .popup-menu-content.mw-menu,
+.bms-popup-background-dark .popup-menu-content.mw-menu,
+.bms-popup-surface-light .popup-menu-content.mw-menu,
+.bms-popup-surface-dark .popup-menu-content.mw-menu {
+  background-color: rgba(28, 28, 32, 0.75) !important;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.bms-popup-background-light .popup-menu-content.mw-menu .popup-menu-item,
+.bms-popup-surface-light .popup-menu-content.mw-menu .popup-inactive-menu-item,
+.bms-popup-surface-dark .popup-menu-content.mw-menu .popup-inactive-menu-item {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.mw-card {
+  spacing: 14px;
+  min-width: 320px;
+  padding: 2px 4px;
+}
+
+.mw-jobs {
+  spacing: 4px;
+}
+
+.mw-block {
+  spacing: 4px;
+}
+
+.mw-heading {
+  font-weight: bold;
+}
+
+.mw-value {
+  font-feature-settings: "tnum";
+}
+
+.mw-value.warn { color: #f5c211; }
+.mw-value.crit { color: #ed333b; }
+
+/* The trend's line and fill take this colour. */
+.mw-trend {
+  height: 30px;
+  color: #62a0ea;
+}
+
+.mw-trend.warn { color: #f5c211; }
+.mw-trend.crit { color: #ed333b; }
+
+.mw-dim {
+  font-size: 0.85em;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.mw-note {
+  max-width: 320px;
+}
+
+.mw-job {
+  font-size: 0.85em;
+  max-width: 190px;
+  padding-right: 12px;
+}
+
+.mw-gap {
+  height: 4px;
+}
+
+/* GNOME light mode: extension.js adds .mw-light to the panel button and the menu. */
+.mw-light .mw-icon.warn { color: #9a6700; }
+.mw-light .mw-icon.crit { color: #c01c28; }
+.mw-light .mw-value.warn { color: #9a6700; }
+.mw-light .mw-value.crit { color: #c01c28; }
+.mw-light .mw-trend { color: #3584e4; }
+.mw-light .mw-trend.warn { color: #c88800; }
+.mw-light .mw-trend.crit { color: #e01b24; }
+.mw-light .mw-dim { color: rgba(0, 0, 0, 0.7); }
+
+/* The overview is dark in light mode too, and the panel is transparent over it. */
+#panel:overview .mw-light .mw-icon.warn { color: #f5c211; }
+#panel:overview .mw-light .mw-icon.crit { color: #ed333b; }
+
+/* Blur my Shell with light popups: a light tint and dark text, not the dark tint above. */
+.bms-popup-background-light .popup-menu-content.mw-menu.mw-light,
+.bms-popup-surface-light .popup-menu-content.mw-menu.mw-light {
+  background-color: rgba(250, 250, 251, 0.75) !important;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.bms-popup-background-light .popup-menu-content.mw-menu.mw-light .popup-menu-item,
+.bms-popup-surface-light .popup-menu-content.mw-menu.mw-light .popup-inactive-menu-item {
+  color: rgba(0, 0, 0, 0.85);
+}
+
+/* Blur my Shell can be set to dark popups in light mode: those keep the dark tint, so they
+   need the dark colours back. */
+.bms-popup-background-dark .mw-light .mw-dim,
+.bms-popup-surface-dark .mw-light .mw-dim { color: rgba(255, 255, 255, 0.75); }
+.bms-popup-background-dark .mw-light .mw-value.warn,
+.bms-popup-surface-dark .mw-light .mw-value.warn { color: #f5c211; }
+.bms-popup-background-dark .mw-light .mw-value.crit,
+.bms-popup-surface-dark .mw-light .mw-value.crit { color: #ed333b; }
+.bms-popup-background-dark .mw-light .mw-trend,
+.bms-popup-surface-dark .mw-light .mw-trend { color: #62a0ea; }
+.bms-popup-background-dark .mw-light .mw-trend.warn,
+.bms-popup-surface-dark .mw-light .mw-trend.warn { color: #f5c211; }
+.bms-popup-background-dark .mw-light .mw-trend.crit,
+.bms-popup-surface-dark .mw-light .mw-trend.crit { color: #ed333b; }

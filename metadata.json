@@ -1,0 +1,12 @@
+{
+  "uuid": "machine-weather@jasperblues.github.io",
+  "name": "Machine Weather",
+  "description": "How your machine is coping, in the top bar: one icon that turns yellow, then red, when the disk, memory, CPU or GPU needs attention. Details in the menu.",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "url": "https://github.com/jasperblues/gnome-machine-weather",
+  "settings-schema": "org.gnome.shell.extensions.machine-weather",
+  "version-name": "1.0"
+}

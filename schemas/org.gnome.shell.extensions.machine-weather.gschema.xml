@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.gnome.shell.extensions.machine-weather.Demo">
+    <value nick="off" value="0"/>
+    <value nick="normal" value="1"/>
+    <value nick="warn" value="2"/>
+    <value nick="crit" value="3"/>
+  </enum>
+  <schema id="org.gnome.shell.extensions.machine-weather" path="/org/gnome/shell/extensions/machine-weather/">
+    <key name="device" type="s">
+      <default>''</default>
+      <summary>Disk to watch</summary>
+      <description>A name from /sys/block, e.g. nvme0n1 or sda. Leave empty to pick the first NVMe, SATA, virtio or SD disk.</description>
+    </key>
+    <key name="warn-ms" type="u">
+      <range min="1" max="60000"/>
+      <default>100</default>
+      <summary>Yellow at this many ms per write</summary>
+      <description>The icon turns yellow when the disk's average time per completed write, over the last 45 seconds, reaches this.</description>
+    </key>
+    <key name="crit-ms" type="u">
+      <range min="1" max="60000"/>
+      <default>500</default>
+      <summary>Red at this many ms per write</summary>
+      <description>The icon turns red when the disk's average time per completed write, over the last 45 seconds, reaches this.</description>
+    </key>
+    <key name="cpu-warn-percent" type="u">
+      <range min="1" max="100"/>
+      <default>90</default>
+      <summary>Yellow when the CPU is this busy</summary>
+      <description>The icon turns yellow when the CPU's average over the last 30 seconds reaches this percentage. A busy CPU never turns it red.</description>
+    </key>
+    <key name="gpu-warn-percent" type="u">
+      <range min="1" max="100"/>
+      <default>90</default>
+      <summary>Yellow when the GPU is this busy</summary>
+      <description>The icon turns yellow when the GPU's average over the last 30 seconds reaches this percentage. A busy GPU never turns it red.</description>
+    </key>
+    <key name="heavy-lock-path" type="s">
+      <default>''</default>
+      <summary>Path to heavy-lock</summary>
+      <description>Leave empty to use ~/.local/bin/heavy-lock, then PATH. If there is none, the menu leaves the jobs section out.</description>
+    </key>
+    <key name="demo" enum="org.gnome.shell.extensions.machine-weather.Demo">
+      <default>'off'</default>
+      <summary>Show fake data</summary>
+      <description>For screenshots and testing: off shows real readings; normal, warn and crit show fixed fake numbers for every resource, in that state.</description>
+    </key>
+  </schema>
+</schemalist>

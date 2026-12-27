@@ -1,0 +1,15 @@
+#!/bin/sh
+# Fake `heavy-lock status` for screenshots (tools/nested-shot.sh --demo), in heavy-lock v10's format; shaped like the crit demo used for the README.
+cat <<'OUT'
+box heavy lock HELD (12 of 121 GB free)
+  gpu: label=model-render caller=me@box pid=100 mem=40GB since=2026-12-27T08:40:02.118204+10:00
+  cpu (12 cores): label=app-gate caller=me@box pid=101 mem=28GB since=2026-12-27T08:54:14.502731+10:00
+  cpu (4 cores): label=gradle-tests caller=me@box pid=102 mem=6GB since=2026-12-27T09:29:42.090415+10:00
+  cpu declared: 16 of 62 cores (32 threads x 2, less 2)
+  disk-heavy (--io heavy): 0 of 1 running
+  disk: nvme0n1 takes 1300 ms per write (31 writes in 2.1 s; limit 250 ms); choked: jobs that start now wait for it (at most 10 min)
+  disk signal: write latency of nvme0n1
+  waiting, in order:
+    gpu voice-render  (waiting for the disk, at most 4 min more)
+    light+io big-copy  (waiting for the disk, at most 7 min more)
+OUT
