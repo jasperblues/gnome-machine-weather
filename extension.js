@@ -243,6 +243,9 @@ const MachineWeather = GObject.registerClass(
 class MachineWeather extends PanelMenu.Button {
     _init(ext) {
         super._init(0.5, 'Machine Weather');
+        // Match the tray icons beside it (AppIndicator's compact mode: 10px), not the wider
+        // padding a panel-wide theme such as Roomy Panel gives every button.
+        this.add_style_class_name('mw-button');
         this._settings = ext.getSettings();
         this._cancellable = new Gio.Cancellable();
         this._sampling = false;

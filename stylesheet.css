@@ -1,3 +1,9 @@
+/* One icon: pad like the tray icons beside it (AppIndicator compact mode), not 16px. */
+#panel .panel-button.mw-button {
+  -natural-hpadding: 10px;
+  -minimum-hpadding: 6px;
+}
+
 .mw-icon.warn { color: #f5c211; }
 .mw-icon.crit { color: #ed333b; }
 
